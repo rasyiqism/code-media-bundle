@@ -29,3 +29,7 @@ frames/
 # Local env
 .env
 .env.*
+
+# Local user preferences / generated projects
+.code-media-bundle/
+my-*/

@@ -80,8 +80,13 @@ done < <(find templates -mindepth 1 -maxdepth 1 -type d | sort)
 # Basic script behavior
 tmpdir="$(mktemp -d)"
 trap 'rm -rf "$tmpdir"' EXIT
-bash ./scripts/new-project.sh motion-p5js "$tmpdir/my-p5" >/dev/null
+bash ./scripts/new-project.sh motion-p5js "$tmpdir/my-p5" --goal "test" --notes "smoke" >/dev/null
 [ -f "$tmpdir/my-p5/README.md" ] || fail "new-project.sh did not copy template"
-ok "new-project.sh copies template"
+[ -d "$tmpdir/my-p5/assets" ] || fail "new-project.sh did not create assets/"
+[ -d "$tmpdir/my-p5/out" ] || fail "new-project.sh did not create out/"
+[ -d "$tmpdir/my-p5/frames" ] || fail "new-project.sh did not create frames/"
+[ -f "$tmpdir/my-p5/project.media.json" ] || fail "new-project.sh did not write project.media.json"
+[ -f ".code-media-bundle/preferences.json" ] || fail "new-project.sh did not save bundle preference"
+ok "new-project.sh copies template + creates folders + saves preference"
 
 echo "All smoke checks passed."

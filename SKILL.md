@@ -93,13 +93,19 @@ Project deps (auto):
 - GeoMeshy: `git clone` repo (if missing) and `cargo run --locked -p geomeshy-cli --bin geomeshy -- ...`
 
 ### 5) Scaffold and run
-1. Copy using helper (preferred) or manual copy:
+1. Setelah user memilih tool/template, **simpan preferensi itu otomatis** dan scaffold project dengan helper (preferred):
    ```bash
-   bash ./scripts/new-project.sh <template-name> <new-project-dir>
+   bash ./scripts/new-project.sh <template-name> <new-project-dir> --goal "<tujuan>" --notes "<opsional>"
    ```
+   Script ini otomatis:
+   - menyalin template ke folder project baru
+   - membuat folder project yang dibutuhkan (`assets/`, `out/`, plus `frames/` atau `input/` sesuai jenis template)
+   - menyimpan preferensi project di `<new-project-dir>/project.media.json`
+   - menyimpan preferensi terakhir di `.code-media-bundle/preferences.json` (lokal, di-ignore git)
 2. Read the template `README.md`, install deps, run dev/render.
 3. Keep first version small (one scene / one shot / one mechanic), then iterate.
 4. For video: confirm fixed fps/resolution and a working `mp4` output (frames -> ffmpeg). Use `scripts/ffmpeg/*` presets for encode/resize/audio/slideshow.
+5. Jika user hanya memilih tool tapi belum menentukan nama folder, buat default yang jelas, mis. `./my-<template>-project` (atau nama berbasis tujuan), lalu tetap jalankan scaffold agar preferensi + folder tersimpan.
 
 ## Templates
 

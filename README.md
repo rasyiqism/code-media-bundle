@@ -39,7 +39,11 @@ Bundled starter kit for code-driven creative projects (motion graphics, 3D video
 2. Ask goal (motion graphic / 3D video / game) + any hard constraints.
 3. Pick automatically from `SKILL.md` rules + `TOOLS.md` (or give 1 recommended + 1 lightweight alternative).
 4. **Siapkan/install tool yang dibutuhkan** untuk pilihan user (sesuai OS/spek), lalu install dependency project. Untuk install sistem (`sudo`/aplikasi besar), minta konfirmasi dulu kecuali user sudah minta setup otomatis penuh.
-5. Copy template (`scripts/new-project.sh`), jalankan/dev/render sesuai README template.
+5. Setelah user memilih tool, jalankan scaffold:
+   ```bash
+   bash ./scripts/new-project.sh <template-name> <new-project-dir> --goal "tujuan"
+   ```
+   Ini otomatis menyimpan preferensi pilihan user (`project.media.json` + `.code-media-bundle/preferences.json`) dan membuat folder project (`assets/`, `out/`, `frames/`/`input/` sesuai template).
 
 ## Quick check
 ```bash
