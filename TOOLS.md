@@ -156,10 +156,20 @@ Link GitHub/repo resmi (verifikasi sebelum install; beberapa project punya mirro
 | OpenFilm | https://github.com/openfilm/openfilm |
 | OpenMontage | https://github.com/OpenMontageInc/OpenMontage |
 | Sequence | https://github.com/alamkanak/sequence |
-| OpenCut | https://github.com/OpenCut-app/OpenCut |
+| OpenCut (kanonis) | https://github.com/OpenCut-app/OpenCut |
 | PilotCut | https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi) |
 | Puppeteer | https://github.com/puppeteer/puppeteer |
 | Playwright | https://github.com/microsoft/playwright |
+
+### Alternatif / fork komunitas (verifikasi fit dulu)
+
+| Project | Repo | Kenapa relevan | Catatan |
+|---|---|---|---|
+| Video-Use (adaptasi) | https://github.com/zeusgromx/video-use-turkish | Workflow edit video dengan AI coding agent (cut/audio/color/subtitle/shorts) | Bukan repo kanonis "video-use" utama; cek lisensi & kompatibilitas |
+| OpenCut (fork aktif) | https://github.com/waterblower/opencut | Fork OpenCut dengan aktivitas publik terbaru saat dicek | Beda dari repo kanonis `OpenCut-app/OpenCut` |
+| OpenCut (agent-friendly fork) | https://github.com/clawnify/OpenCut | Editor video agent-friendly / eksperimen HyperFrames | Fork/eksperimen; verifikasi fitur MCP/agent |
+| OpenMontage (fork) | https://github.com/namxely/OpenMontage | Fork dengan variasi workflow/tools | Pilih hanya jika butuh; kanonis: `OpenMontageInc/OpenMontage` |
+| Concat | (belum ada repo GitHub kanonis yang terverifikasi) | Sering disebut sebagai editor OSS bergaya CapCut + MCP | Jangan pakai link asumsi; verifikasi sumber asli sebelum install |
 
 Catatan:
 - Tidak semua tool di atas “dimasukkan source-nya” ke bundle; kebanyakan dipakai sebagai dependency/CLI eksternal.
