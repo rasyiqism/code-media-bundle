@@ -41,9 +41,9 @@ Bundled starter kit for code-driven creative projects (motion graphics, 3D video
 4. **Siapkan/install tool yang dibutuhkan** untuk pilihan user (sesuai OS/spek), lalu install dependency project. Untuk install sistem (`sudo`/aplikasi besar), minta konfirmasi dulu kecuali user sudah minta setup otomatis penuh.
 5. Setelah user memilih tool, jalankan scaffold:
    ```bash
-   bash ./scripts/new-project.sh <template-name> <new-project-dir> --goal "tujuan"
+   bash ./scripts/new-project.sh <template-name> [new-project-dir] --goal "tujuan"
    ```
-   Ini otomatis menyimpan preferensi pilihan user (`project.media.json` + `.code-media-bundle/preferences.json`) dan membuat folder project (`assets/`, `out/`, `frames/`/`input/` sesuai template).
+   Ini otomatis menyimpan preferensi pilihan user (`project.media.json` di dalam project + `.code-media-bundle/preferences.json`) dan membuat folder project (`assets/`, `out/`, `frames/`/`input/` sesuai template). Jika `new-project-dir` tidak diisi, project dibuat rapi di `./projects/my-<template>-project`.
 
 ## Quick check
 ```bash

@@ -4,7 +4,7 @@
 #
 # Usage:
 #   ./scripts/new-project.sh <template-name> [new-project-dir] [--goal "text"] [--notes "text"]
-#   (if new-project-dir omitted, defaults to ./my-<template>-project)
+#   (if new-project-dir omitted, defaults to ./projects/my-<template>-project)
 #
 # Examples:
 #   ./scripts/new-project.sh motion-remotion ./my-video
@@ -17,7 +17,7 @@ PREF_FILE="$PREF_DIR/preferences.json"
 
 usage() {
   echo "Usage: $0 <template-name> [new-project-dir] [--goal \"text\"] [--notes \"text\"]" >&2
-  echo "Default project dir: ./my-<template>-project" >&2
+  echo "Default project dir: ./projects/my-<template>-project" >&2
   echo "Available templates:" >&2
   ls -1 "$TEMPLATES" >&2
   exit 1
@@ -35,10 +35,11 @@ if [ $# -gt 0 ] && [[ "${1:-}" != --* ]]; then
 fi
 
 if [ -z "$DEST" ]; then
-  DEST="./my-${NAME}-project"
+  mkdir -p "./projects"
+  DEST="./projects/my-${NAME}-project"
   i=2
   while [ -e "$DEST" ]; do
-    DEST="./my-${NAME}-project-$i"
+    DEST="./projects/my-${NAME}-project-$i"
     i=$((i+1))
   done
 fi

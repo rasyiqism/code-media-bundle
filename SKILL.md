@@ -95,17 +95,18 @@ Project deps (auto):
 ### 5) Scaffold and run
 1. Setelah user memilih tool/template, **simpan preferensi itu otomatis** dan scaffold project dengan helper (preferred):
    ```bash
-   bash ./scripts/new-project.sh <template-name> <new-project-dir> --goal "<tujuan>" --notes "<opsional>"
+   bash ./scripts/new-project.sh <template-name> [new-project-dir] --goal "<tujuan>" --notes "<opsional>"
    ```
    Script ini otomatis:
    - menyalin template ke folder project baru
    - membuat folder project yang dibutuhkan (`assets/`, `out/`, plus `frames/` atau `input/` sesuai jenis template)
    - menyimpan preferensi project di `<new-project-dir>/project.media.json`
    - menyimpan preferensi terakhir di `.code-media-bundle/preferences.json` (lokal, di-ignore git)
+   - jika folder tujuan tidak diisi, project otomatis dibuat rapi di `./projects/my-<template>-project`
 2. Read the template `README.md`, install deps, run dev/render.
 3. Keep first version small (one scene / one shot / one mechanic), then iterate.
 4. For video: confirm fixed fps/resolution and a working `mp4` output (frames -> ffmpeg). Use `scripts/ffmpeg/*` presets for encode/resize/audio/slideshow.
-5. Jika user hanya memilih tool tapi belum menentukan nama folder, buat default yang jelas, mis. `./my-<template>-project` (atau nama berbasis tujuan), lalu tetap jalankan scaffold agar preferensi + folder tersimpan.
+5. Jika user hanya memilih tool tapi belum menentukan nama folder, biarkan default script (`./projects/my-<template>-project`) agar semua project tersimpan rapi di folder `projects/`.
 
 ## Templates
 

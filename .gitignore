@@ -32,4 +32,5 @@ frames/
 
 # Local user preferences / generated projects
 .code-media-bundle/
+projects/
 my-*/
