@@ -199,6 +199,17 @@ Daftar pilihan agent (verifikasi nama/fitur resmi sebelum install; ketersediaan 
 6. DeepSeek Harness (DeepSeek)
 7. Z Code (Zhipu AI)
 
+### Format skill/command (ringkas, terverifikasi 2026-12-23)
+Default portabel: `.agents/skills/<skill-id>/SKILL.md` (`name` + `description` frontmatter).
+
+| Agent | Lokasi/format terverifikasi | Invoke | Sumber / catatan |
+|---|---|---|---|
+| Antigravity (local PC check) | `~/.gemini/skills/<name>/SKILL.md`, `~/.gemini/config/skills/<name>/SKILL.md`, `~/.gemini/antigravity/builtin/skills/<name>/SKILL.md` (terlihat di PC). Plugin: `~/.gemini/config/plugins/*/skills/*/SKILL.md` | Slash command / model discovery (builtin contoh `/automation`) | Workflows legacy: `.agents/workflows/*.md` atau `~/.gemini/config/global_workflows/*.md`; migrasi ke `.agents/skills/<name>/SKILL.md` / `~/.gemini/config/skills/<name>/SKILL.md` (dari skill `migrate-workflows` bawaan). |
+| DeepSeek Harness | `.dsh/skills/` + `.agents/skills/` (project), `<dshHome>/skills` + `<agentsHome>/skills` (user); file `SKILL.md` atau flat `<name>.md` | Auto on-demand (`tool-skill`) / `/name` token (user-invocable) | https://deepseekdocs.com/en/docs/features/skills |
+| Qoder | `~/.qoder/skills/{skill-name}/SKILL.md` (user), `.qoder/skills/{skill-name}/SKILL.md` (project, override) | Auto by description / manual `/skill-name` | https://docs.qoder.com/extensions/skills |
+| Kimi Code CLI | `~/.kimi-code/skills/` (atau `$KIMI_CODE_HOME/skills`) + `~/.agents/skills`; project `.kimi-code/skills/`, `.agents/skills/`; `SKILL.md` atau flat `.md` | `/skill:<name>` + auto | https://www.kimi.com/code/docs/en/kimi-code-cli/customization/skills.html |
+| Z Code | Dilaporkan: `~/.agents/skills/<name>/SKILL.md` (personal) / skills folder di repo (team), `SKILL.md` markdown | Nama folder jadi `/command` + auto by description | https://automata.sale/en/blog/ai-automation/how-to-use-zcode-skills-and-commands/ (pihak ketiga; verifikasi dengan instalasi Z Code). Docs resmi Z Code: https://docs.z.ai/devpack/tool/zcode |
+
 ## Quick defaults (when user is unsure)
 - Low-spec PC + 3D video: **Three.js template** (720p/30fps). Alternatives: Babylon.js / PlayCanvas.
 - Low-spec PC + motion graphic: **Remotion** (Node) / **Motion Canvas** (diagram) / **HyperFrames-style HTML** (lightest).

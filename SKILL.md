@@ -219,6 +219,18 @@ Gunakan agent yang bisa edit file + jalankan command. Pilihan umum (verifikasi n
 6. DeepSeek Harness (DeepSeek)
 7. Z Code (Zhipu AI)
 
+### Format skill/command (ringkas, terverifikasi 2026-12-23)
+Gunakan format portabel **Agent Skill** saat ragu: `.agents/skills/<skill-id>/SKILL.md` (frontmatter `name`, `description`).
+
+| Agent | Format / lokasi yang terverifikasi | Cara pakai | Catatan |
+|---|---|---|---|
+| Antigravity (Google, local check) | Folder skill + `SKILL.md` (YAML `name`/`description`). Terlihat di PC: `~/.gemini/antigravity/builtin/skills/*/SKILL.md`, `~/.gemini/antigravity-cli/builtin/skills/*/SKILL.md`, `~/.gemini/skills/*/SKILL.md`, `~/.gemini/config/skills/*/SKILL.md`, `~/.gemini/config/plugins/*/skills/*/SKILL.md` | Slash command / model discovery (contoh builtin: `/automation`; skill migrasi menyebut slash `/<name>`) | Workflows legacy masih terlihat: project `.agents/workflows/*.md` / global `~/.gemini/config/global_workflows/*.md` -> target migrasi `.agents/skills/<name>/SKILL.md` atau `~/.gemini/config/skills/<name>/SKILL.md`. Format "Rules" user-native belum dipastikan publik; aman pakai Skills. |
+| DeepSeek Harness | `<root>/<name>/SKILL.md` atau flat `<root>/<name>.md` (1 level). Policy: `disable-model-invocation`, `user-invocable` | Auto on-demand oleh model (`tool-skill`) / token `/name` untuk skill user-invocable | Project: `.dsh/skills`, `.agents/skills`. User: `<dshHome>/skills`, `<agentsHome>/skills`. Nearest same-name layer menang; frontmatter invalid = skill di-drop. |
+| Qoder | `{skill-name}/SKILL.md` | Auto by description, atau manual `/skill-name`; `/` untuk daftar skill | User: `~/.qoder/skills/{skill-name}/SKILL.md`. Project: `.qoder/skills/{skill-name}/SKILL.md` (project override). Bisa scaffold `/create-skill` atau `npx skills add ... -a qoder`. |
+| Kimi Code CLI | Directory `SKILL.md` (disarankan) atau flat `<name>.md` | `/skill:<name>` manual + auto by description; `/` bisa sisip skill pill | User: `~/.kimi-code/skills/` (atau `$KIMI_CODE_HOME/skills`) + `~/.agents/skills`. Project: `.kimi-code/skills/`, `.agents/skills/`. Vars: `${KIMI_SKILL_DIR}`, `${KIMI_SKILL_NAME}`, `${KIMI_SKILL_ARGUMENTS}`. |
+| Z Code | Laporan pihak ketiga: folder skill berisi `SKILL.md` (+ file pendukung) | Nama folder jadi command (`/nama-skill`) + auto trigger via description | Sumber: artikel automata.sale (bukan spec resmi Z Code). Lokasi yang dilaporkan: `~/.agents/skills/<name>/SKILL.md` (personal) / skills folder di repo (team). Verifikasi di instalasi Z Code sebelum mengandalkannya. |
+| Claude/Codex/Gemini/OpenCode/Qwen (acuan cepat) | Umumnya `SKILL.md` (Agent Skills) | Slash/explicit + auto tergantung tool | Gunakan path native masing-masing (`.claude/skills`, `.agents/skills`, `.gemini/skills`, `.qoder/skills`, `.opencode/skills`); cek detail di docs resmi saat setup. |
+
 ## Link repo/source (verifikasi sebelum install)
 - Remotion: https://github.com/remotion-dev/remotion
 - Remotion Skills: https://github.com/remotion-dev/skills
