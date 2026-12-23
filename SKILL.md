@@ -225,6 +225,7 @@ Gunakan ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dep
 - Concat: https://github.com/jub0t/Concat
 - OpenCut (kanonis): https://github.com/OpenCut-app/OpenCut
 - PilotCut: https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi)
+- CutPilot: https://github.com/Hellotravisss/cutpilot
 
 Alternatif/fork komunitas (bukan kanonis, verifikasi dulu):
 - Video-Use adaptasi: https://github.com/zeusgromx/video-use-turkish

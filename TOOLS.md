@@ -159,6 +159,7 @@ Link GitHub/repo resmi (verifikasi sebelum install; beberapa project punya mirro
 | Concat | https://github.com/jub0t/Concat |
 | OpenCut (kanonis) | https://github.com/OpenCut-app/OpenCut |
 | PilotCut | https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi) |
+| CutPilot | https://github.com/Hellotravisss/cutpilot |
 | Puppeteer | https://github.com/puppeteer/puppeteer |
 | Playwright | https://github.com/microsoft/playwright |
 
