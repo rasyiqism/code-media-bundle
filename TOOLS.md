@@ -177,6 +177,28 @@ Catatan:
 - Tidak semua tool di atas “dimasukkan source-nya” ke bundle; kebanyakan dipakai sebagai dependency/CLI eksternal.
 - Unreal/Unity/Shotstack/Creatomate/JSON2Video/Plainly bukan repo source utama yang dibundle (produk/engine/API berlisensi/komersial).
 
+## 10) AI Coding Agents (opsional, untuk menjalankan workflow ini)
+
+Daftar pilihan agent (verifikasi nama/fitur resmi sebelum install; ketersediaan bisa berubah).
+
+### CLI / Terminal
+1. Claude Code CLI (Anthropic)
+2. OpenAI Codex CLI (OpenAI)
+3. Antigravity CLI (Google)
+4. Gemini CLI (Google)
+5. Qwen Code CLI (Alibaba)
+6. Kimi Code CLI (Moonshot AI)
+7. OpenCode
+
+### Desktop App
+1. Claude Desktop (Anthropic)
+2. OpenAI Codex App (OpenAI)
+3. Google Antigravity (Google)
+4. Qoder (Alibaba)
+5. Kimi Code Desktop (Moonshot AI)
+6. DeepSeek Harness (DeepSeek)
+7. Z Code (Zhipu AI)
+
 ## Quick defaults (when user is unsure)
 - Low-spec PC + 3D video: **Three.js template** (720p/30fps). Alternatives: Babylon.js / PlayCanvas.
 - Low-spec PC + motion graphic: **Remotion** (Node) / **Motion Canvas** (diagram) / **HyperFrames-style HTML** (lightest).

@@ -198,6 +198,27 @@ Gunakan ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dep
 
 **Aturan cepat:** kalau user tidak yakin / spek low, pilih rank 1-2 di kategori yang sesuai.
 
+## AI coding agents (opsional)
+Gunakan agent yang bisa edit file + jalankan command. Pilihan umum (verifikasi nama/fitur resmi):
+
+**CLI / Terminal**
+1. Claude Code CLI (Anthropic)
+2. OpenAI Codex CLI (OpenAI)
+3. Antigravity CLI (Google)
+4. Gemini CLI (Google)
+5. Qwen Code CLI (Alibaba)
+6. Kimi Code CLI (Moonshot AI)
+7. OpenCode
+
+**Desktop App**
+1. Claude Desktop (Anthropic)
+2. OpenAI Codex App (OpenAI)
+3. Google Antigravity (Google)
+4. Qoder (Alibaba)
+5. Kimi Code Desktop (Moonshot AI)
+6. DeepSeek Harness (DeepSeek)
+7. Z Code (Zhipu AI)
+
 ## Link repo/source (verifikasi sebelum install)
 - Remotion: https://github.com/remotion-dev/remotion
 - Remotion Skills: https://github.com/remotion-dev/skills
