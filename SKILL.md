@@ -128,9 +128,17 @@ Project deps (auto):
 ## Full tool options
 Read `TOOLS.md` for the complete catalog (motion/3D video/game/assets/support tools) with spec guidance. Prefer tools already installed on the user's PC.
 
-## Tool ranking (ringan/mudah -> berat)
+## Kategori & ranking (ringan/mudah -> berat)
 
-Gunakan ranking ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dependency sedikit. **Berat** = install besar, render lama, butuh GPU/RAM tinggi.
+Gunakan ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dependency sedikit. **Berat** = install besar, render lama, butuh GPU/RAM tinggi.
+
+### Kategori (pemetaan cepat)
+- **Web/Motion Graphics (dari nol):** Remotion, Motion Canvas, HyperFrames-style HTML/CSS, p5.js, R3F+Remotion.
+- **Footage/CLI automation (video existing):** FFmpeg, Auto-Editor, Editly, MoviePy, Whisper+FFmpeg (caption), PyAV/VidGear/MLT/GStreamer.
+- **3D/Math/Edukasi:** Three.js/Babylon/PlayCanvas, Blender bpy/headless, Manim, (lanjutan: VapourSynth/AviSynth+).
+- **Game/Interactive:** Phaser, Godot, Three.js/Babylon/PlayCanvas game starter, Unity/Unreal.
+- **AI Agent workflow:** Agent Skills (Remotion/HyperFrames/FFmpeg) + MCP server (Kinocut/FFmpeg MCP/video-editor MCP). Verifikasi command/docs resmi sebelum install.
+- **Cloud JSON-to-video:** Shotstack, Creatomate, JSON2Video, Plainly (tanpa kelola render infra sendiri).
 
 ### A) Motion graphic / animasi dari nol
 | Rank | Tool | Level | Kenapa | Template |
@@ -182,6 +190,40 @@ Gunakan ranking ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU ren
 | 4 | Blender scripting (asset) | Berat | DCC besar tapi fleksibel | (pakai Blender template/scripts) |
 
 **Aturan cepat:** kalau user tidak yakin / spek low, pilih rank 1-2 di kategori yang sesuai.
+
+## Link repo/source (verifikasi sebelum install)
+- Remotion: https://github.com/remotion-dev/remotion
+- Remotion Skills: https://github.com/remotion-dev/skills
+- Motion Canvas: https://github.com/motion-canvas/motion-canvas
+- HyperFrames: https://github.com/heygen-com/hyperframes
+- Three.js: https://github.com/mrdoob/three.js
+- R3F: https://github.com/pmndrs/react-three-fiber
+- Babylon.js: https://github.com/BabylonJS/Babylon.js
+- PlayCanvas: https://github.com/playcanvas/engine
+- p5.js: https://github.com/processing/p5.js
+- FFmpeg: https://github.com/FFmpeg/FFmpeg (resmi: https://ffmpeg.org)
+- Editly: https://github.com/mifi/editly
+- MoviePy: https://github.com/Zulko/moviepy
+- Auto-Editor: https://github.com/WyattBlue/auto-editor
+- PyAV: https://github.com/PyAV-Org/PyAV
+- VidGear: https://github.com/abhiTronix/vidgear
+- MLT: https://github.com/mltframework/mlt
+- GStreamer: https://gitlab.freedesktop.org/gstreamer/gstreamer
+- Manim: https://github.com/ManimCommunity/manim
+- Blender: https://projects.blender.org/blender/blender
+- Godot: https://github.com/godotengine/godot
+- Phaser: https://github.com/phaserjs/phaser
+- GeoMeshy: https://github.com/LucasLuchetta/GeoMeshy
+- Whisper: https://github.com/openai/whisper
+- Kinocut MCP: https://github.com/KyaniteLabs/kinocut
+- FFmpeg MCP Server: https://github.com/Ashutos1997/ffmpeg-mcp-server
+- MCP Video Editor: https://github.com/AISEO-VirtualabDigital/mcp-video-editor
+- ClaudeClip: https://github.com/gulkoa/claudeclip
+- OpenFilm: https://github.com/openfilm/openfilm
+- OpenMontage: https://github.com/OpenMontageInc/OpenMontage
+- Sequence: https://github.com/alamkanak/sequence
+- OpenCut: https://github.com/OpenCut-app/OpenCut
+- PilotCut: https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi)
 
 ## When adapting
 - Expose params (text, colors, duration, fps, resolution, seed) at top of main file.

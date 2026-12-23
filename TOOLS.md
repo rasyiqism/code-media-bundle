@@ -79,7 +79,7 @@ Use these to make coding agents safer and more accurate. **Verify package names/
 | FFmpeg MCP server | MCP server | FFmpeg operations exposed as MCP tools | `npx @ash_j1997/ffmpeg-mcp-server@latest setup` |
 | Blender MCP / video MCP servers | MCP server | Agent controls Blender/editor timeline | Check project docs; config varies by agent |
 
-Other agent-video workflows to evaluate (docs/fit vary): **Video-Use**, **OpenFilm**, **OpenMontage**, **Concat**, **Sequence**, MCP video-editor bridges (CapCut/OpenCut/Blender). Prefer tools with dry-run, explicit output paths, and non-destructive edits.
+Other agent-video workflows to evaluate (docs/fit vary): **Video-Use** (cari repo kanonis terbaru), **OpenFilm**, **OpenMontage**, **Concat** (nama umum; verifikasi repo), **Sequence**, MCP video-editor bridges (CapCut/OpenCut/Blender). Prefer tools with dry-run, explicit output paths, and non-destructive edits.
 
 Safety notes:
 - Prefer skills for code-generation guidance; prefer MCP for tool-constrained media operations.
@@ -153,6 +153,11 @@ Link GitHub/repo resmi (verifikasi sebelum install; beberapa project punya mirro
 | FFmpeg MCP Server | https://github.com/Ashutos1997/ffmpeg-mcp-server |
 | MCP Video Editor | https://github.com/AISEO-VirtualabDigital/mcp-video-editor |
 | ClaudeClip | https://github.com/gulkoa/claudeclip |
+| OpenFilm | https://github.com/openfilm/openfilm |
+| OpenMontage | https://github.com/OpenMontageInc/OpenMontage |
+| Sequence | https://github.com/alamkanak/sequence |
+| OpenCut | https://github.com/OpenCut-app/OpenCut |
+| PilotCut | https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi) |
 | Puppeteer | https://github.com/puppeteer/puppeteer |
 | Playwright | https://github.com/microsoft/playwright |
 
