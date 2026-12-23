@@ -222,6 +222,7 @@ Gunakan ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dep
 - OpenFilm: https://github.com/openfilm/openfilm
 - OpenMontage: https://github.com/OpenMontageInc/OpenMontage
 - Sequence: https://github.com/alamkanak/sequence
+- Concat: https://github.com/jub0t/Concat
 - OpenCut (kanonis): https://github.com/OpenCut-app/OpenCut
 - PilotCut: https://www.pilotcut.com (produk; repo GitHub kanonis belum diverifikasi)
 
@@ -230,7 +231,7 @@ Alternatif/fork komunitas (bukan kanonis, verifikasi dulu):
 - OpenCut fork aktif: https://github.com/waterblower/opencut
 - OpenCut agent-friendly fork: https://github.com/clawnify/OpenCut
 - OpenMontage fork: https://github.com/namxely/OpenMontage
-- Concat: belum ada repo GitHub kanonis yang terverifikasi (jangan asumsi link)
+- Concat (catatan): repo https://github.com/jub0t/Concat sudah diverifikasi ada; tetap cek fit/keamanan MCP sebelum dipakai
 
 ## When adapting
 - Expose params (text, colors, duration, fps, resolution, seed) at top of main file.
