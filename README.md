@@ -43,7 +43,7 @@ Bundled starter kit for code-driven creative projects (motion graphics, 3D video
    ```bash
    bash ./scripts/new-project.sh <template-name> [new-project-dir] --goal "tujuan"
    ```
-   Ini otomatis menyimpan preferensi pilihan user (`project.media.json` di dalam project + `.code-media-bundle/preferences.json`) dan membuat folder project (`assets/`, `out/`, `frames/`/`input/` sesuai template). Jika `new-project-dir` tidak diisi, project dibuat rapi di `./projects/my-<template>-project`.
+   Ini otomatis menyimpan preferensi pilihan user (`project.media.json` di dalam project + `.code-media-bundle/preferences.json`) dan membuat folder project (`assets/`, `out/`, `frames/`/`input/` sesuai template). Jika `new-project-dir` tidak diisi, project dibuat rapi di folder `projects/` **di lokasi kerja saat ini** (mis. kalau kamu jalanin dari `/media/.../VIDEOKU`, maka project dibuat di `/media/.../VIDEOKU/projects/...`). Bisa dioverride dengan `CODE_MEDIA_PROJECTS_DIR`.
 
 ## Quick check
 ```bash

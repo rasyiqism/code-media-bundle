@@ -17,7 +17,8 @@ PREF_FILE="$PREF_DIR/preferences.json"
 
 usage() {
   echo "Usage: $0 <template-name> [new-project-dir] [--goal \"text\"] [--notes \"text\"]" >&2
-  echo "Default project dir: ./projects/my-<template>-project" >&2
+  echo "Default project dir: <current-working-dir>/projects/my-<template>-project" >&2
+  echo "Override base dir with CODE_MEDIA_PROJECTS_DIR=/path/to/projects" >&2
   echo "Available templates:" >&2
   ls -1 "$TEMPLATES" >&2
   exit 1
@@ -35,11 +36,12 @@ if [ $# -gt 0 ] && [[ "${1:-}" != --* ]]; then
 fi
 
 if [ -z "$DEST" ]; then
-  mkdir -p "./projects"
-  DEST="./projects/my-${NAME}-project"
+  BASE_DIR="${CODE_MEDIA_PROJECTS_DIR:-$PWD/projects}"
+  mkdir -p "$BASE_DIR"
+  DEST="$BASE_DIR/my-${NAME}-project"
   i=2
   while [ -e "$DEST" ]; do
-    DEST="./projects/my-${NAME}-project-$i"
+    DEST="$BASE_DIR/my-${NAME}-project-$i"
     i=$((i+1))
   done
 fi

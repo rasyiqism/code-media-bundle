@@ -102,11 +102,11 @@ Project deps (auto):
    - membuat folder project yang dibutuhkan (`assets/`, `out/`, plus `frames/` atau `input/` sesuai jenis template)
    - menyimpan preferensi project di `<new-project-dir>/project.media.json`
    - menyimpan preferensi terakhir di `.code-media-bundle/preferences.json` (lokal, di-ignore git)
-   - jika folder tujuan tidak diisi, project otomatis dibuat rapi di `./projects/my-<template>-project`
+   - jika folder tujuan tidak diisi, project otomatis dibuat rapi di `./projects/my-<template>-project` **relative ke current working directory** (bukan lokasi bundle). Ini penting kalau user sedang kerja di folder media/project lain.
 2. Read the template `README.md`, install deps, run dev/render.
 3. Keep first version small (one scene / one shot / one mechanic), then iterate.
 4. For video: confirm fixed fps/resolution and a working `mp4` output (frames -> ffmpeg). Use `scripts/ffmpeg/*` presets for encode/resize/audio/slideshow.
-5. Jika user hanya memilih tool tapi belum menentukan nama folder, biarkan default script (`./projects/my-<template>-project`) agar semua project tersimpan rapi di folder `projects/`.
+5. Jika user hanya memilih tool tapi belum menentukan nama folder, biarkan default script agar project tersimpan rapi di `projects/` pada folder kerja saat ini (atau `CODE_MEDIA_PROJECTS_DIR` bila user menetapkan base folder project).
 
 ## Templates
 
