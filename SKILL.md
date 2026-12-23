@@ -128,6 +128,61 @@ Project deps (auto):
 ## Full tool options
 Read `TOOLS.md` for the complete catalog (motion/3D video/game/assets/support tools) with spec guidance. Prefer tools already installed on the user's PC.
 
+## Tool ranking (ringan/mudah -> berat)
+
+Gunakan ranking ini untuk auto-pick. **Ringan/mudah** = cepat setup, RAM/CPU rendah, dependency sedikit. **Berat** = install besar, render lama, butuh GPU/RAM tinggi.
+
+### A) Motion graphic / animasi dari nol
+| Rank | Tool | Level | Kenapa | Template |
+|---|---|---|---|---|
+| 1 | FFmpeg slideshow | Ringan | CLI saja, tanpa engine animasi | `scripts/ffmpeg/slideshow.sh` |
+| 2 | p5.js | Ringan | JS sederhana, preview browser | `templates/motion-p5js` |
+| 3 | HyperFrames-style HTML/CSS | Ringan | HTML/CSS murni, mudah diedit agent | `templates/motion-hyperframes` |
+| 4 | Motion Canvas | Sedang | Perlu Node+TS, ada editor | `templates/motion-motion-canvas` |
+| 5 | Remotion | Sedang | React+Node+Chromium render; kuat tapi setup lebih berat | `templates/motion-remotion` |
+| 6 | Manim | Sedang-Berat | Python+ffmpeg; LaTeX bisa menambah beban | `templates/motion-manim` |
+| 7 | R3F + Remotion (3D motion) | Berat | React+3D+render video | `templates/3d-r3f-remotion` |
+
+### B) Edit footage existing (cut/merge/resize/caption)
+| Rank | Tool | Level | Kenapa | Template |
+|---|---|---|---|---|
+| 1 | FFmpeg | Ringan | Paling cepat, standar industri, deterministik | `templates/footage-ffmpeg` |
+| 2 | Auto-Editor | Ringan-Sedang | CLI simpel, tapi butuh analisis audio/video | `templates/video-auto-editor` |
+| 3 | Editly | Sedang | Node+FFmpeg, enak untuk JSON spec | `templates/video-editly` |
+| 4 | MoviePy | Sedang | Python mudah, tapi lebih lambat dari ffmpeg | `templates/video-moviepy` |
+| 5 | Whisper + FFmpeg (caption) | Sedang-Berat | Transkripsi berat (tergantung model/CPU/GPU) | `templates/video-captions` |
+| 6 | PyAV/VidGear/MLT/GStreamer pipeline custom | Berat | Fleksibel tapi setup/debug kompleks | (pakai saat perlu) |
+
+### C) 3D video
+| Rank | Tool | Level | Kenapa | Template |
+|---|---|---|---|---|
+| 1 | Three.js + Vite (frame render) | Sedang-Ringan | Paling ringan untuk 3D code-first | `templates/3d-threejs-vite` |
+| 2 | Babylon.js / PlayCanvas | Sedang | Fitur engine lebih banyak, sedikit lebih berat | `templates/3d-babylon-vite` / `templates/3d-playcanvas-vite` |
+| 3 | R3F + Remotion | Sedang-Berat | Stack React+3D+timeline | `templates/3d-r3f-remotion` |
+| 4 | Blender headless (Eevee) | Berat | Install besar, render 3D nyata | `templates/3d-video-blender` |
+| 5 | Blender Cycles | Sangat berat | Butuh GPU/RAM besar, render lambat | (no template default) |
+| 6 | Unreal Movie Render Queue | Sangat berat | Install & resource sangat besar | (no template default) |
+
+### D) Game
+| Rank | Tool | Level | Kenapa | Template |
+|---|---|---|---|---|
+| 1 | Phaser (2D web) | Ringan | Setup cepat, Node+browser | `templates/2d-game-phaser` |
+| 2 | Three.js game starter (web 3D) | Sedang-Ringan | Code-first, ringan dibanding engine besar | `templates/3d-game-threejs` |
+| 3 | Babylon.js / PlayCanvas (web 3D) | Sedang | Fitur engine lebih lengkap | `templates/3d-game-babylon` / `templates/3d-playcanvas-vite` |
+| 4 | Godot 4 (2D/3D) | Sedang | Editor+export enak, install sedang | `templates/2d-game-godot` / `templates/3d-game-godot` |
+| 5 | Unity | Berat | Editor/build berat | (no template) |
+| 6 | Unreal | Sangat berat | Paling berat (disk/GPU/build) | (no template) |
+
+### E) 3D asset (procedural/CAD)
+| Rank | Tool | Level | Kenapa | Template |
+|---|---|---|---|---|
+| 1 | OpenSCAD | Ringan | Parametrik sederhana, fokus CAD | (referensi) |
+| 2 | GeoMeshy | Ringan-Sedang | CPU-only, butuh Rust toolchain | `templates/3d-asset-geomeshi` |
+| 3 | CadQuery/build123d | Sedang | Python CAD scripting | (referensi) |
+| 4 | Blender scripting (asset) | Berat | DCC besar tapi fleksibel | (pakai Blender template/scripts) |
+
+**Aturan cepat:** kalau user tidak yakin / spek low, pilih rank 1-2 di kategori yang sesuai.
+
 ## When adapting
 - Expose params (text, colors, duration, fps, resolution, seed) at top of main file.
 - Keep assets in `assets/`, code in `src/`; deterministic outputs (`frames/`, `out.mp4`).
