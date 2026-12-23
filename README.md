@@ -4,7 +4,7 @@ Bundled starter kit for code-driven creative projects (motion graphics, 3D video
 
 ## Includes
 - `SKILL.md` — workflow for AI: detect PC specs, ask minimal questions, auto-pick stack, scaffold template.
-- `TOOLS.md` — **complete tool options** (motion/3D video/footage editing/game/assets/AI-agent integrations/cloud APIs/support) with spec guidance.
+- `TOOLS.md` — **complete tool options** (motion/3D video/footage editing/game/assets/AI-agent integrations/cloud APIs/support) + link repo/source resmi tiap tool.
 - `scripts/detect_specs.sh` / `scripts/detect_specs.ps1` — detects OS/CPU/RAM/GPU + tools + auto recommendation (tier).
 - `scripts/new-project.sh` — copy template into a new project.
 - `scripts/smoke_check.sh` — quick local sanity check (no dependency install/network).

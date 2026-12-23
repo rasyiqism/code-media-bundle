@@ -111,6 +111,55 @@ Tradeoff: fast integration, but adds vendor lock-in, cost, and data/upload const
 | Rust + cargo | GeoMeshy/Sculta/Bevy toolchains |
 | Git | Version project assets/code |
 
+## 9) Official repo/source links (reference)
+
+Link GitHub/repo resmi (verifikasi sebelum install; beberapa project punya mirror/kanal rilis berbeda).
+
+| Tool | Repo / source |
+|---|---|
+| Remotion | https://github.com/remotion-dev/remotion |
+| Remotion Skills | https://github.com/remotion-dev/skills |
+| Motion Canvas | https://github.com/motion-canvas/motion-canvas |
+| HyperFrames (HeyGen) | https://github.com/heygen-com/hyperframes |
+| Three.js | https://github.com/mrdoob/three.js |
+| React Three Fiber | https://github.com/pmndrs/react-three-fiber |
+| Babylon.js | https://github.com/BabylonJS/Babylon.js |
+| PlayCanvas Engine | https://github.com/playcanvas/engine |
+| p5.js | https://github.com/processing/p5.js |
+| FFmpeg | https://github.com/FFmpeg/FFmpeg (mirror; official: https://ffmpeg.org) |
+| Editly | https://github.com/mifi/editly |
+| MoviePy | https://github.com/Zulko/moviepy |
+| Auto-Editor | https://github.com/WyattBlue/auto-editor |
+| PyAV | https://github.com/PyAV-Org/PyAV |
+| VidGear | https://github.com/abhiTronix/vidgear |
+| MLT Framework | https://github.com/mltframework/mlt |
+| GStreamer | https://gitlab.freedesktop.org/gstreamer/gstreamer (official; GitHub mirrors exist) |
+| Manim (Community) | https://github.com/ManimCommunity/manim |
+| Blender | https://projects.blender.org/blender/blender (official; GitHub mirror: https://github.com/blender/blender) |
+| VapourSynth | https://github.com/vapoursynth/vapoursynth |
+| AviSynth+ | https://github.com/AviSynth/AviSynthPlus |
+| Godot | https://github.com/godotengine/godot |
+| Phaser | https://github.com/phaserjs/phaser |
+| Raylib | https://github.com/raysan5/raylib |
+| Bevy | https://github.com/bevyengine/bevy |
+| GeoMeshy | https://github.com/LucasLuchetta/GeoMeshy |
+| OpenSCAD | https://github.com/openscad/openscad |
+| CadQuery | https://github.com/CadQuery/cadquery |
+| build123d | https://github.com/gumyr/build123d |
+| FreeCAD | https://github.com/FreeCAD/FreeCAD |
+| Whisper (OpenAI) | https://github.com/openai/whisper |
+| whisper.cpp | https://github.com/ggml-org/whisper.cpp |
+| Kinocut MCP | https://github.com/KyaniteLabs/kinocut |
+| FFmpeg MCP Server | https://github.com/Ashutos1997/ffmpeg-mcp-server |
+| MCP Video Editor | https://github.com/AISEO-VirtualabDigital/mcp-video-editor |
+| ClaudeClip | https://github.com/gulkoa/claudeclip |
+| Puppeteer | https://github.com/puppeteer/puppeteer |
+| Playwright | https://github.com/microsoft/playwright |
+
+Catatan:
+- Tidak semua tool di atas “dimasukkan source-nya” ke bundle; kebanyakan dipakai sebagai dependency/CLI eksternal.
+- Unreal/Unity/Shotstack/Creatomate/JSON2Video/Plainly bukan repo source utama yang dibundle (produk/engine/API berlisensi/komersial).
+
 ## Quick defaults (when user is unsure)
 - Low-spec PC + 3D video: **Three.js template** (720p/30fps). Alternatives: Babylon.js / PlayCanvas.
 - Low-spec PC + motion graphic: **Remotion** (Node) / **Motion Canvas** (diagram) / **HyperFrames-style HTML** (lightest).
