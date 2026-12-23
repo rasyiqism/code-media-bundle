@@ -1,0 +1,9 @@
+{
+  "name": "video-editly-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "npx --yes editly edit.spec.json",
+    "check": "node -e \"JSON.parse(require('fs').readFileSync('edit.spec.json','utf8')); console.log('edit.spec.json OK')\""
+  }
+}

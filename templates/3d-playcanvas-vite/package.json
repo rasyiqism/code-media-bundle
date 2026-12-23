@@ -1,0 +1,19 @@
+{
+  "name": "playcanvas-video-starter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "render:frames": "node render.mjs",
+    "render:mp4": "ffmpeg -y -framerate 30 -i frames/frame_%04d.png -pix_fmt yuv420p out.mp4"
+  },
+  "dependencies": {
+    "playcanvas": "^2.0.0"
+  },
+  "devDependencies": {
+    "puppeteer": "^24.0.0",
+    "vite": "^6.0.0"
+  }
+}

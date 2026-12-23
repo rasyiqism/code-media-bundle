@@ -1,0 +1,36 @@
+{
+  "outPath": "./out/output.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "audioFilePath": null,
+  "defaults": {
+    "transition": { "name": "fade" },
+    "duration": 3
+  },
+  "clips": [
+    {
+      "duration": 2,
+      "layers": [
+        { "type": "fill-color", "color": "#0b1020" },
+        {
+          "type": "title",
+          "text": "Editly Starter",
+          "textColor": "#e2e8f0",
+          "position": "center"
+        }
+      ]
+    },
+    {
+      "duration": 3,
+      "layers": [
+        { "type": "fill-color", "color": "#111b35" },
+        {
+          "type": "subtitle",
+          "text": "Edit edit.spec.json to compose clips, titles, and audio.",
+          "textColor": "#cbd5e1"
+        }
+      ]
+    }
+  ]
+}

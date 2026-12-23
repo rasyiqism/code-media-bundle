@@ -1,0 +1,4 @@
+# Example concat list for ffmpeg
+# Use files with matching codecs/resolution/fps for -c copy
+file 'out/clip_trim.mp4'
+file 'out/clip_vertical.mp4'
